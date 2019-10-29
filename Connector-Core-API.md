@@ -1,4 +1,4 @@
-# Info
+## Info
 
 Взаимодействие осуществляется по протоколу [JSON-RPC](https://www.jsonrpc.org/specification) поверх WebSocket.
 
@@ -43,3 +43,5 @@ Core отправляет запрос, connector отвечает специа�
   }
 }
 ```
+
+См. [go connector lib](Go-connector-lib).
