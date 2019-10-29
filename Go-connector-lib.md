@@ -26,4 +26,4 @@
 
 Для подключения к core необходимо [установить WebSocket соединение](https://github.com/Rightech/ric-edge/blob/master/internal/pkg/ws/ws.go#L39) и вызвать метод [ServeWithReconnect](https://github.com/Rightech/ric-edge/blob/master/pkg/jsonrpc/serve.go#L31), передав ему экземпляр WebSocket клиента и экземпляр структуры handler, реализующей интерфейс Caller. 
 
-Данный метод будет следить за разрывами соединения и производить переподключение.
+Данный метод будет следить за разрывами соединения и производить переподключения.
