@@ -1,3 +1,3 @@
 Welcome to the ric-edge wiki!
 
-- [Connector-Core API](api)
+- [Connector-Core API](Connector-Core-api)
