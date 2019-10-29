@@ -1,4 +1,4 @@
-# Info
+## Info
 
 Для создания нового connector'a необходимо создать структуру, реализующую интерфейс [Caller](https://github.com/Rightech/ric-edge/blob/master/pkg/jsonrpc/jsonrpc.go#L36).
 
@@ -21,3 +21,9 @@
 2. У данного экземпляра есть метод Send*, который служит для отправки новых сообщений
 
 > *Метод Send можно вызывать из другой горутины
+
+## Connect
+
+Для подключения к core необходимо [установить WebSocket соединение](https://github.com/Rightech/ric-edge/blob/master/internal/pkg/ws/ws.go#L39) и вызвать метод [ServeWithReconnect](https://github.com/Rightech/ric-edge/blob/master/pkg/jsonrpc/serve.go#L31), передав ему экземпляр WebSocket клиента и экземпляр структуры handler, реализующей интерфейс Caller. 
+
+Данный метод будет следить за разрывами соединения и производить переподключение.
